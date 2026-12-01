@@ -1,6 +1,9 @@
 # Book Store API (Spring Boot)
 
-Run: `docker compose up --build -d`  (Java 17+)
+Run with Docker:
+1. Copy `.env.example` to `.env` and fill in your own values
+2. Start the stack: `docker compose up -d`
+3. Open http://localhost:5173
 
 Endpoints (same for /books and /customers):
 - GET    /books        -> 200
